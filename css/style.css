@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --colorprimary: #808000;
+    --colorstrong: #247c7c;
+    --colorbg: #cee6ec;
+    --colorbg2: white;
+    --color-titulos: #191970;
+    --color-text: #2f4f4f;
+    --spacing: 20px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--colorbg);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 30px;
+    background-color: var(--colorbg2);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    transition: color 0.4s ease;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.logo:hover {
+    color: red;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    /*background-color: var(--colorbg);*/
+}
+
+header a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navegacion {
+    display: flex;
+    /*flex-direction: row;*/
+    gap: var(--spacing);
+    /*justify-content: flex-end;*/
+}
+
+.navegacion a {
+    transition: 1s ease;
+    font-weight: 500;
+    position: relative;
+}
+
+.navegacion a:hover {
+    color: red;
+    /*text-decoration: underline red;
+    esto lo intente pero no se hace asi,
+    esta mal*/
+}
+
+.navegacion a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #3a8de0;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    transition: transform 300ms ease;
+}
+
+.navegacion a:hover::after {
+    transform: scaleX(1);
+}
+
+.informacionPersonal {
+    /*background-color: var(--colorbg);*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    margin: 64px;
+}
+
+.foto {
+    width: 100%;
+    /*max-width: 80%;
+    margin: 0 auto;
+    background-color: #191970;*/
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.descripcion {
+    /*background-color: aliceblue;*/
+    text-align: left;
+    width: 100%;
+    /*max-width: 80%;
+    margin: 40px;*/
+    line-height: 1.7;
+}
+
+.descripcion h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    /*margin: 20px 0 0px auto;*/
+    margin-bottom: 12px;
+}
+
+.descripcion h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: rgb(41, 41, 107);
+    /*margin: 0px 0 10px auto;*/
+    margin-bottom: 24px;
+}
+
+.descripcion p {
+    margin-bottom: 20px;
+}
+
+strong {
+    font-weight: 700;
+}
+
+footer {
+    background-color: var(--colorstrong);
+}
+
+.enlacesPaginasExternas {
+    display: flex;
+    justify-content: end;
+    gap: 32px;
+    margin: 64px;
+}
+
+
+.btn {
+    border: #75b2eb solid;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10%;
+    background-color: #75b2eb;
+    text-decoration: none;
+    color: var(--color-text);
+    font-size: 20px;
+}
+
+.btn:hover {
+    background-color: var(--colorbg);
+}
+
+.enlacesPropios {
+    display: flex;
+    flex-direction: column;
+    margin: 64px;
+    text-align: left;
+    gap: 32px;
+    width: 100%;
+}
+
+.enlacesPropios h3 {
+    
+    font-size: 30px;
+    font-weight: 600;
+    padding: 10px;
+    text-decoration: underline red;
+    text-align: left;
+    max-width: 80%;
+    margin: 40px;
+    bottom: -10px;
+}
