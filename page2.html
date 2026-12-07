@@ -5,58 +5,72 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Contacto</title>
+     <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
 </head>
 
 <body>
     <header>
-        <a href="index.html">MJ</a>
+        <div class="logo"><a href="index.html">MJ</a></div>
+
         <nav>
-            <ul>
-                <li>About</li>
-                <li>Skills</li>
-                <li>Cheatsheets</li>
-                <li>Recursos</li>
-                <li>Contacto</li>
+            <ul class="navegacion">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Cheatsheets</a></li>
+                <li><a href="#">Recursos</a></li>
+                <li><a href="page2.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section>
-            <h1>Contacto</h1>
-        </section>
-        <p>
+        <section class="contacto">
+
+            <h1 class="subrayado">Contacto</h1>
+        
+            <p>
             Si quieres saber saber mas sobre mi o mis intereses, no dudes en
             rellenar este formulario y hacermelo saber
-        </p>
-        <form action="#" method="POST">
-            <fieldset>
-                <legend>Datos personales</legend>
-                <div>
-                    <label for="name">Nombre completo</label>
-                    <input type="text" id="name" name="name" placeholder="Tu nombre aqui" required />
-                </div>
-                <div>
-                    <label for="email">Correo electrónico</label>
-                    <input type="email" id="email" name="email" placeholder="Aqui tu email" required />
-                </div>
-                <div>
-                    <label for="asunto">Asunto</label>
-                    <input type="text" id="asunto" name="asunto" placeholder="Que quieres preguntar" required />
-                </div>
-                <div>
-                    <label for="mensaje">Mensaje</label>
-                    <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Aqui tu mensaje"
-                        required></textarea>
-                </div>
-                <div>
-                    <input type="submit" value="enviar" />
-                </div>
-            </fieldset>
-        </form>
+            </p>
+            <section class="formulario">
+                <form action="#" method="POST" >
+                    <fieldset class="partesFormulario">
+                        <div>
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" placeholder="Tu nombre aqui" required />
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Aqui tu email" required />
+                        </div>
+                        <div>
+                            <label for="asunto">Asunto</label>
+                            <input type="text" id="asunto" name="asunto" placeholder="Que quieres preguntar" required />
+                        </div>
+                        <div>
+                            <label for="mensaje">Mensaje</label>
+                            <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Aqui tu mensaje"
+                                required></textarea>
+                        </div>
+                        
+                            <button type="submit" class="btnenviar">Enviar</button>
+                        
+                    </fieldset>
+                </form>
+            </section>
+        </section>
     </main>
     <footer>
-        <p>&copy; 2026 Maria Teran - Estudiante</p>
+        <section class="enlacesFooter">
+            <a href="https://github.com/teranmj/control-gastos" class="efooter">Github</a>
+            <a href="https://www.linkedin.com" class="efooter">linkedin</a>
+            <a href="index.html" class="efooter">Home</a>
+            <a href="#" class="efooter">About</a>
+            <a href="page2.html" class="efooter">Contacto</a>
+        </section>
+        <p>Hecho con <span class="corazon">♥</span></p>
+        <p class="registro">&copy; 2026 Maria Teran - Estudiante</p>
     </footer>
 </body>
 
