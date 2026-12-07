@@ -149,6 +149,14 @@ strong {
 
 footer {
     background-color: var(--colorstrong);
+    color: white;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
 }
 
 .enlacesPaginasExternas {
@@ -193,4 +201,33 @@ footer {
     max-width: 80%;
     margin: 40px;
     bottom: -10px;
+}
+
+.enlacesFooter {
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+.efooter {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+
+.corazon {
+    font-size: inherit;
+      color: #e63946;
+      display: inline-block;
+      animation: latido 1s infinite ease-in-out;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.25);
 }
