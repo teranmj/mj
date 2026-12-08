@@ -7,7 +7,7 @@
 :root {
     --colorprimary: #808000;
     --colorstrong: #247c7c;
-    --colorbg: #cee6ec;
+    --colorbg: hsl(192, 26%, 96%);
     --colorbg2: white;
     --color-titulos: #191970;
     --color-text: #2f4f4f;
@@ -133,25 +133,14 @@ header a {
 }
 
 .descripcion h1 {
-    font-size: 3rem;
+    font-size: 4rem;
     font-weight: 700;
     /*margin: 20px 0 0px auto;*/
     margin-bottom: 12px;
 }
 
-.contacto h1 {
-    font-size: 3rem;
-    font-weight: 700;
-   
-    margin-bottom: 12px;
-    padding: 10px;
-    text-decoration: underline red;
-    text-align: left;
-    max-width: 80%;
-    bottom: -15px;
-}
 
-.descripcion h2 {
+.smallh2{
     font-size: 2rem;
     font-weight: 500;
     color: rgb(41, 41, 107);
@@ -207,20 +196,23 @@ footer {
     flex-direction: column;
     margin: 64px;
     text-align: left;
-    gap: 32px;
     width: 100%;
+    line-height: 1.7;
 }
-
-.enlacesPropios h3 {
+h2 {
+font-size: 2.5rem;
+    font-weight: 700;
+}
+.enlacesPropios h2,
+.informacionPersonal h2,
+.contacto h2 {
     
-    font-size: 30px;
-    font-weight: 600;
     padding: 10px;
-    text-decoration: underline red;
+    text-decoration: underline red ;
+    text-underline-offset: 8px;
     text-align: left;
     max-width: 80%;
-    margin: 40px;
-    bottom: -10px;
+    
 }
 
 .enlacesFooter {
@@ -255,7 +247,7 @@ footer {
 
 .formulario {
     border: 1px solid #ccc;
-    background-color: rgb(235, 250, 250);
+    background-color: var(--colorbg2);
     width: 100%;
     /*max-width: 80%;
     margin: 0 auto;
@@ -288,4 +280,12 @@ padding: 15px;
 }
 .btnenviar {
     align-self: flex-start;
+}
+
+.sobremi {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    margin: 64px;
 }
