@@ -205,7 +205,8 @@ font-size: 2.5rem;
 }
 .enlacesPropios h2,
 .informacionPersonal h2,
-.contacto h2 {
+.contacto h2,
+.sobremi h2 {
     
     padding: 10px;
     text-decoration: underline red ;
@@ -275,8 +276,8 @@ font-size: 2.5rem;
 .formulario input,
 .partesFormulario textarea,
 .partesFormulario button  {
-font-size: 16px;
-padding: 15px;
+     font-size: 16px;
+    padding: 15px;
 }
 .btnenviar {
     align-self: flex-start;
@@ -288,4 +289,30 @@ padding: 15px;
     align-items: flex-start;
     gap: 32px;
     margin: 64px;
+}
+
+.columna {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.columnaFoto {
+    width: 300px;
+    height: auto;
+    border-radius: 16px;
+    
+}
+
+.sobremi h3 {
+    font-weight: 500;
+    font-size: 2.0rem;
+}
+
+h4 {
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: rgb(41, 41, 107);
+    /*margin: 0px 0 10px auto;*/
+    margin-bottom: 24px;
 }
