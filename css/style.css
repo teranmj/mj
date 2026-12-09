@@ -13,7 +13,9 @@
     --color-text: #2f4f4f;
     --spacing: 20px;
 }
-
+html {
+    scroll-behavior: smooth;
+}
 body {
     font-family: 'Roboto', sans-serif;
     color: var(--color-text);
@@ -26,8 +28,8 @@ body {
 header {
     position: sticky;
     top: 0;
-    z-index: 10;
-    padding: 30px;
+    z-index: 100;
+    padding: 1rem 2rem;
     background-color: var(--colorbg2);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     display: flex;
@@ -45,28 +47,24 @@ header {
     color: red;
 }
 
-main {
-    flex: 1;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 40px 30px;
-    /*background-color: var(--colorbg);*/
-}
 
-header a {
+/*header a {
     text-decoration: none;
     color: inherit;
-}
+}*/
 
 .navegacion {
     display: flex;
     /*flex-direction: row;*/
     gap: var(--spacing);
     /*justify-content: flex-end;*/
+    flex-wrap: wrap;
+    transition: all 3s ease-in-out;
 }
 
 .navegacion a {
+    text-decoration: none;
+    color: inherit;
     transition: 1s ease;
     font-weight: 500;
     position: relative;
@@ -96,6 +94,58 @@ header a {
     transform: scaleX(1);
 }
 
+.btnAmburguesa {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    position: relative;
+    z-index: 1000;
+}
+
+.btnAmburguesa span {
+    width: 25px;
+    height: 3px;
+    background-color: grey;
+    margin: 3px;
+    transition: all 0.3s ease;
+    border-radius: 3px;
+}
+
+.btnModoOscuro {
+    background-color: var(--colorbg2);
+    border: 0.5px solid #ddd;
+    border-radius: 8px;
+    padding: 0.5rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    transition: background-color 0.3s ease;
+}
+
+.btnModoOscuro:hover {
+    background-color: rgb(215, 219, 220);
+}
+.icono-luna {
+    display: none;
+}
+
+body.modo-oscuro .icono-sol {
+    display: none;
+}
+
+body.modo-oscuro .icono-luna {
+    display: inline;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    /*background-color: var(--colorbg);*/
+    
+}
 .informacionPersonal {
     /*background-color: var(--colorbg);*/
     display: flex;
@@ -288,20 +338,31 @@ font-size: 2.5rem;
     flex-direction: column;
     align-items: flex-start;
     gap: 32px;
-    margin: 64px;
+   margin: 64px;
 }
 
 .columna {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 32px;
+    justify-content: center;
+   
+}
+
+.cajaFoto{
+    flex: 0 1 300px;
 }
 
 .columnaFoto {
     width: 300px;
     height: auto;
     border-radius: 16px;
-    
+    display: block;
+}
+
+.columnaDescripcion {
+    flex: 1 1 350px;
 }
 
 .sobremi h3 {
@@ -315,4 +376,40 @@ h4 {
     color: rgb(41, 41, 107);
     /*margin: 0px 0 10px auto;*/
     margin-bottom: 24px;
+}
+
+
+@media (max-width: 768px) {
+    .btnAmburguesa {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .navegacion {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        height: 100vh;
+        width: 280px;
+        flex-direction: column;
+        padding: 5rem 2rem ;
+        gap: 1.5rem;
+        transition: right 0.5s ease;
+        box-shadow: -5px 0 15px rgb(0, 0, 0, 0.2);
+        overflow: auto;
+        background: white;
+    }
+
+    .navegacion.abierto {
+        right: 0;
+        
+    }
+
+    .navegacionLink {
+        width: 100%;
+        text-align: center;
+        padding: 1rem;
+        font-size: 1rem;
+    }
 }
